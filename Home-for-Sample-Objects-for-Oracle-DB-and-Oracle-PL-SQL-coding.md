@@ -1,4 +1,4 @@
 Hello,
 
-For PL/SQL Training this projet is published. 
+For PL/SQL Training this project is published. 
 
