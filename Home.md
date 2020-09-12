@@ -19,6 +19,8 @@ This three program elements are listed above can be executed by another database
 
 
 Resources: 
+
+
 [1]      https://www.oracle.com/us/assets/openworld-demographics-2015-2556148.pdf,(05.2017)
 
 [2]      http://www.oracle.com/technetwork/database/application-development/plsql/overview/index.html,(05.2017)
