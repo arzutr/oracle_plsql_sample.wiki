@@ -10,9 +10,9 @@ Most common used building and managing PL/SQL program units can be listed below:
 
  
 
-FUNCTIONS
-PROCEDURES
-PACKAGES
+* FUNCTIONS
+* PROCEDURES
+* PACKAGES
  
 
 This three program elements are listed above can be executed by another databases program units, non-database program units or in the other program units of the deployed source database.
